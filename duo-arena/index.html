@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111126">
+  <meta name="description" content="Duo Arena — free two-player games to play together.">
+  <title>Duo Arena — Two Players, One Arena</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Duo Arena home"><span class="brand-mark">✦</span><span>DUO<span class="brand-accent">ARENA</span></span></a>
+    <nav><a href="#games">Games</a><a href="#how">How to play</a></nav>
+    <button class="sound-btn" id="installBtn" hidden>＋ Install app</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE LOCAL MULTIPLAYER ARCADE</div>
+        <h1>Two players.<br><span class="gradient-text">One epic arena.</span></h1>
+        <p>Challenge your friend, share a screen, and find out who rules the room. No accounts. No downloads. Just play.</p>
+        <a class="primary-btn" href="#games">Explore games <span>→</span></a>
+        <div class="hero-meta"><span>✦ 8 mini-games</span><span>◈ Free forever</span><span>⌁ Works offline</span></div>
+      </div>
+      <div class="hero-art" aria-label="Arcade game illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="float-card card-x">✕</div><div class="float-card card-o">◯</div>
+        <div class="arcade-core"><div class="core-spark">✦</div><div class="core-title">DUO<br>ARENA</div><div class="core-sub">LET THE GAMES BEGIN</div></div>
+        <div class="float-pill">PLAYER 01 <b>●</b></div><div class="float-pill pill-two">PLAYER 02 <b>●</b></div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>08</strong><span>ARCADE GAMES</span></div><div><strong>02</strong><span>PLAYERS</span></div><div><strong>∞</strong><span>REMATCHES</span></div>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading"><div><div class="eyebrow">PICK YOUR BATTLE</div><h2>Choose a game<span class="accent-dot">.</span></h2></div><span class="section-note">All games are played on one device</span></div>
+      <div class="game-grid" id="gameGrid">
+        <button class="game-card featured" data-game="tictactoe"><span class="game-icon purple">✕<small>◯</small></span><span class="game-tag">STRATEGY</span><strong>Tic-Tac-Toe</strong><span class="game-desc">A timeless battle of Xs and Os.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="connect"><span class="game-icon blue">▦</span><span class="game-tag">STRATEGY</span><strong>Connect Four</strong><span class="game-desc">Connect four discs before your rival.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="rps"><span class="game-icon pink">✊</span><span class="game-tag">QUICK PLAY</span><strong>Rock Paper Scissors</strong><span class="game-desc">Read your opponent. Make your move.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="memory"><span class="game-icon orange">▧</span><span class="game-tag">MEMORY</span><strong>Memory Match</strong><span class="game-desc">Remember the cards and find pairs.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="number"><span class="game-icon green">＋</span><span class="game-tag">BRAIN GAME</span><strong>Number Battle</strong><span class="game-desc">Pick a number closest to the target.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="cricket"><span class="game-icon yellow">🏏</span><span class="game-tag">SPORTS</span><strong>Hand Cricket</strong><span class="game-desc">Bat, bowl and chase the target.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="dice"><span class="game-icon cyan">⚄</span><span class="game-tag">LUCK</span><strong>Dice Battle</strong><span class="game-desc">Roll the dice and race to 30 points.</span><span class="play-link">Play now <b>↗</b></span></button>
+        <button class="game-card" data-game="tap"><span class="game-icon red">⚡</span><span class="game-tag">REACTION</span><strong>Quick Tap</strong><span class="game-desc">React fast when the arena turns green.</span><span class="play-link">Play now <b>↗</b></span></button>
+      </div>
+    </section>
+
+    <section class="how-section" id="how"><div class="how-icon">♧</div><div><div class="eyebrow">SUPER SIMPLE</div><h2>Same screen. Same fun.</h2><p>Choose a game, pass the device when needed, and compete. Your scores stay on this device.</p></div><a class="outline-btn" href="#games">Find your game →</a></section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>DUO<span class="brand-accent">ARENA</span></span></a><span>Made for friendly rivalries. © <span id="year"></span> Duo Arena</span></footer>
+
+  <div class="modal" id="gameModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <section class="game-panel" role="dialog" aria-modal="true" aria-labelledby="gameTitle">
+      <div class="panel-top"><button class="back-btn" id="backBtn">← All games</button><span class="panel-label">DUO ARENA / MATCH</span><button class="close-btn" id="closeBtn" aria-label="Close">✕</button></div>
+      <div class="panel-heading"><div><div class="eyebrow" id="gameCategory">LOCAL MULTIPLAYER</div><h2 id="gameTitle">Tic-Tac-Toe</h2></div><button class="reset-btn" id="resetBtn">↻ Restart</button></div>
+      <div id="gameArea" class="game-area"></div>
+      <p class="panel-foot">✦ Play together on the same device</p>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

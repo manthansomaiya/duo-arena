@@ -1,0 +1,19 @@
+{
+  "name": "Duo Arena \u2014 Two Player Games",
+  "short_name": "Duo Arena",
+  "description": "A free local multiplayer arcade with eight games.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b19",
+  "theme_color": "#111126",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
